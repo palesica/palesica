@@ -1,8 +1,8 @@
-# Hi, I'm Roma 👋
+# Hi, I'm Roma 🙌
 
-> 👨‍💻 Frontend Lead / Senior Frontend Developer
-> 📈 Creator of [Troika](https://www.troikacharts.com/): high performance trading charts
-> 🌞 Originally from sunny Moldova 🇲🇩
+> 👨‍💻 Frontend Lead / Senior Frontend Developer  
+> 📈 Creator of [Troika](https://www.troikacharts.com/): high performance trading charts  
+> 🌞 Originally from sunny Moldova 🇲🇩  
 > 🌍 Currently based in Tbilisi, Georgia 🇬🇪
 
 ---
